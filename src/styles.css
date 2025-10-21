@@ -1,0 +1,78 @@
+/* 基本的なスタイル - example.htmlから抽出予定 */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+#sidebar {
+  width: 300px;
+  background: #f5f5f5;
+  padding: 20px;
+}
+
+#radar {
+  width: 100%;
+  height: 400px;
+}
+
+.chart-card {
+  flex: 1;
+  padding: 20px;
+}
+
+.year-controls {
+  margin-bottom: 20px;
+}
+
+.year-radio-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.year-radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.auto-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.player-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 0;
+  cursor: pointer;
+}
+
+.player-name {
+  flex: 1;
+}
+
+.focus-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 3px;
+}
+
+.focus-btn:hover {
+  background: #e0e0e0;
+}
+
+.focus-btn.active {
+  background: #007bff;
+  color: white;
+}
